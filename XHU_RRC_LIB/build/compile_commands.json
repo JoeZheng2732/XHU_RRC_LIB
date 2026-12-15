@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/build",
+  "command": "/usr/bin/cc -DXHU_RRC_LIB_ENABLE -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf -g -std=gnu11 -o CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/Critical_Section.c.o -c /home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/Critical_Section.c",
+  "file": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/Critical_Section.c",
+  "output": "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/Critical_Section.c.o"
+},
+{
+  "directory": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/build",
+  "command": "/usr/bin/cc -DXHU_RRC_LIB_ENABLE -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf -g -std=gnu11 -o CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/DJI_Motor.c.o -c /home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/DJI_Motor.c",
+  "file": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/DJI_Motor.c",
+  "output": "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/DJI_Motor.c.o"
+},
+{
+  "directory": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/build",
+  "command": "/usr/bin/cc -DXHU_RRC_LIB_ENABLE -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf -g -std=gnu11 -o CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/HEAP.c.o -c /home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/HEAP.c",
+  "file": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/HEAP.c",
+  "output": "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/HEAP.c.o"
+},
+{
+  "directory": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/build",
+  "command": "/usr/bin/cc -DXHU_RRC_LIB_ENABLE -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc -I/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf -g -std=gnu11 -o CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/PID.c.o -c /home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/PID.c",
+  "file": "/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/PID.c",
+  "output": "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/PID.c.o"
+}
+]

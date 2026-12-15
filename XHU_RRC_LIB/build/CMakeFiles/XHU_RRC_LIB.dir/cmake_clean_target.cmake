@@ -1,0 +1,3 @@
+file(REMOVE_RECURSE
+  "libXHU_RRC_LIB.a"
+)

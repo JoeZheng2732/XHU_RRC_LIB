@@ -1,0 +1,74 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 56,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 59,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"libXHU_RRC_LIB.a"
+			],
+			"targetId" : "XHU_RRC_LIB::@6890427a1f51a3e7e1df",
+			"targetIndex" : 0,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/XHU_RRC_LIB",
+			"paths" : 
+			[
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/HEAP.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/XHU_RRC_LIB_HEAP_Def.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/XHU_RRC_LIB.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/DJI_Motor.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/Critical_Section.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/xhu_rrc_lib_core.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/XHU_RRC_LIB_DJI_Motor_Def.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/PID.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Inc/Motor.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf/libXHU_RRC_LIB_Conf.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf/mod_Critical_Section_Conf.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf/mod_HEAP_Conf.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf/mod_Motor_Conf.h",
+				"/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Conf/mod_PID_Conf.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	}
+}
