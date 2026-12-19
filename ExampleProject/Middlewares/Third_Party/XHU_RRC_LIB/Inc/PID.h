@@ -51,7 +51,7 @@ typedef PID_Inst_t* PID_t;
 
 /**
   *@brief   PID实例的公开部分。
-  *@note    当PID_OUTPUT_F_IS_STRICT_ONLY_READ为0时；
+  *@note    当PID_OUTPUT_F_IS_STRICT_READ_ONLY为0时；
   *@note    可以通过该途径设置PID参数，并读取Output_f。
   */
 typedef struct
@@ -68,7 +68,7 @@ typedef struct
   volatile float  Output_f;                         // 原始计算得到的输出值
 } PID_InstPub_t;
 
-#if (!PID_OUTPUT_F_IS_STRICT_ONLY_READ)
+#if (!PID_OUTPUT_F_IS_STRICT_READ_ONLY)
 typedef PID_InstPub_t* PID_pub_t;
 #endif
 
@@ -154,7 +154,7 @@ typedef struct
   **/
 PID_t New_PID_Instance(void);
 
-#if (!PID_OUTPUT_F_IS_STRICT_ONLY_READ)
+#if (!PID_OUTPUT_F_IS_STRICT_READ_ONLY)
 /**
   *@brief   获取PID实例的公开部分的指针.
   *@param   pPID_Instance

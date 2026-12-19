@@ -229,7 +229,7 @@ size_t PID_Sizeof_Instance(void)
   return (sizeof(struct PID_InstanceTypeDef));
 }
 
-#if (!PID_OUTPUT_F_IS_STRICT_ONLY_READ)
+#if (!PID_OUTPUT_F_IS_STRICT_READ_ONLY)
 PID_pub_t PID_GetPublic(PID_Inst_t *pPID_Instance)
 {
   if(pPID_Instance != NULL)
