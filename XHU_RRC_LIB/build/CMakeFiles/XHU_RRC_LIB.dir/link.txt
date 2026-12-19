@@ -1,2 +1,0 @@
-/usr/bin/ar qc libXHU_RRC_LIB.a "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/Critical_Section.c.o" "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/DJI_Motor.c.o" "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/HEAP.c.o" "CMakeFiles/XHU_RRC_LIB.dir/home/joe-zheng/project/mcu/stm32/XHU_RRC_LIB/Src/PID.c.o"
-/usr/bin/ranlib libXHU_RRC_LIB.a

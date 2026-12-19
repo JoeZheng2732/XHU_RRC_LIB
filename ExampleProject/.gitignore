@@ -1,3 +1,33 @@
-build
+# CubeMX 生成/临时文件
+build/
 mx.scratch
 !.settings
+
+# CMake 生成文件 (如采用源码内构建)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+Makefile
+
+# 构建输出目录
+cmake-build-*/
+
+# 编译器/调试输出
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.list
+
+# clangd 缓存
+.cache/
+
+# 操作系统与临时文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
